@@ -1,0 +1,7 @@
+node_modules/
+playwright-report/
+test-results/
+failure-report/
+failure-results/
+playwright/.cache/
+.DS_Store

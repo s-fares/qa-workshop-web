@@ -1,0 +1,23 @@
+{
+  "name": "playwright-qa-workshop-demo",
+  "version": "1.0.1",
+  "private": true,
+  "description": "Five classroom end-to-end test scenarios for SauceDemo",
+  "scripts": {
+    "setup": "playwright install chromium",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:list": "playwright test --list",
+    "report": "playwright show-report playwright-report",
+    "demo:failure": "playwright test --config=playwright.failure.config.ts --headed",
+    "report:failure": "playwright show-report failure-report",
+    "codegen": "playwright codegen --test-id-attribute=data-test https://www.saucedemo.com/"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}
